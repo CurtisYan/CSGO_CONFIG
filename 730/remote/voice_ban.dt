@@ -1,0 +1,639 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:generic:version{7412167c-06e9-4698-aff2-e63eb59037e7} -->
+{
+	users = 
+	[
+		{
+			flags = 3
+			steamid = 76561199540196684
+		},
+		{
+			flags = 3
+			steamid = 76561199216061514
+		},
+		{
+			flags = 3
+			steamid = 76561199263092523
+		},
+		{
+			flags = 3
+			steamid = 76561199237458136
+		},
+		{
+			flags = 3
+			steamid = 76561198867751111
+		},
+		{
+			flags = 3
+			steamid = 76561199500164725
+		},
+		{
+			flags = 3
+			steamid = 76561198976477872
+		},
+		{
+			flags = 3
+			steamid = 76561199313107093
+		},
+		{
+			flags = 3
+			steamid = 76561199784992428
+		},
+		{
+			flags = 3
+			steamid = 76561199708875221
+		},
+		{
+			flags = 3
+			steamid = 76561199479268619
+		},
+		{
+			flags = 3
+			steamid = 76561199857934604
+		},
+		{
+			flags = 3
+			steamid = 76561199555558359
+		},
+		{
+			flags = 3
+			steamid = 76561199556477865
+		},
+		{
+			flags = 3
+			steamid = 76561199648878091
+		},
+		{
+			flags = 3
+			steamid = 76561199800460508
+		},
+		{
+			flags = 3
+			steamid = 76561198790198190
+		},
+		{
+			flags = 3
+			steamid = 76561199773106555
+		},
+		{
+			flags = 3
+			steamid = 76561199318266682
+		},
+		{
+			flags = 3
+			steamid = 76561199803128319
+		},
+		{
+			flags = 3
+			steamid = 76561199052664809
+		},
+		{
+			flags = 3
+			steamid = 76561198786221593
+		},
+		{
+			flags = 3
+			steamid = 76561199096631545
+		},
+		{
+			flags = 3
+			steamid = 76561199783997292
+		},
+		{
+			flags = 3
+			steamid = 76561198825805063
+		},
+		{
+			flags = 3
+			steamid = 76561199201096939
+		},
+		{
+			flags = 3
+			steamid = 76561198983677319
+		},
+		{
+			flags = 3
+			steamid = 76561198840761990
+		},
+		{
+			flags = 3
+			steamid = 76561199404893757
+		},
+		{
+			flags = 3
+			steamid = 76561199024061812
+		},
+		{
+			flags = 3
+			steamid = 76561199022787074
+		},
+		{
+			flags = 3
+			steamid = 76561199831927888
+		},
+		{
+			flags = 3
+			steamid = 76561199522107445
+		},
+		{
+			flags = 3
+			steamid = 76561198817119195
+		},
+		{
+			flags = 3
+			steamid = 76561199637691090
+		},
+		{
+			flags = 3
+			steamid = 76561199265609019
+		},
+		{
+			flags = 3
+			steamid = 76561199765465843
+		},
+		{
+			flags = 3
+			steamid = 76561199833589999
+		},
+		{
+			flags = 3
+			steamid = 76561199261473809
+		},
+		{
+			flags = 3
+			steamid = 76561199663343307
+		},
+		{
+			flags = 3
+			steamid = 76561199577140071
+		},
+		{
+			flags = 3
+			steamid = 76561199611151571
+		},
+		{
+			flags = 3
+			steamid = 76561199079896451
+		},
+		{
+			flags = 3
+			steamid = 76561199772692310
+		},
+		{
+			flags = 3
+			steamid = 76561199238811725
+		},
+		{
+			flags = 3
+			steamid = 76561198996550527
+		},
+		{
+			flags = 3
+			steamid = 76561199257374604
+		},
+		{
+			flags = 3
+			steamid = 76561199551127474
+		},
+		{
+			flags = 3
+			steamid = 76561199846055796
+		},
+		{
+			flags = 3
+			steamid = 76561199529634556
+		},
+		{
+			flags = 3
+			steamid = 76561199559584662
+		},
+		{
+			flags = 3
+			steamid = 76561199662519976
+		},
+		{
+			flags = 3
+			steamid = 76561199887500229
+		},
+		{
+			flags = 3
+			steamid = 76561198994216982
+		},
+		{
+			flags = 3
+			steamid = 76561199182250559
+		},
+		{
+			flags = 3
+			steamid = 76561199248771523
+		},
+		{
+			flags = 3
+			steamid = 76561199172018594
+		},
+		{
+			flags = 3
+			steamid = 76561199150019121
+		},
+		{
+			flags = 3
+			steamid = 76561199301772215
+		},
+		{
+			flags = 3
+			steamid = 76561199732304236
+		},
+		{
+			flags = 3
+			steamid = 76561199226262072
+		},
+		{
+			flags = 3
+			steamid = 76561199869730139
+		},
+		{
+			flags = 3
+			steamid = 76561199686219667
+		},
+		{
+			flags = 3
+			steamid = 76561199565960436
+		},
+		{
+			flags = 3
+			steamid = 76561199825121583
+		},
+		{
+			flags = 3
+			steamid = 76561199858499256
+		},
+		{
+			flags = 3
+			steamid = 76561199684567470
+		},
+		{
+			flags = 3
+			steamid = 76561199559977353
+		},
+		{
+			flags = 3
+			steamid = 76561199815442834
+		},
+		{
+			flags = 3
+			steamid = 76561199358777013
+		},
+		{
+			flags = 3
+			steamid = 76561198411883444
+		},
+		{
+			flags = 3
+			steamid = 76561199552580161
+		},
+		{
+			flags = 3
+			steamid = 76561199700173149
+		},
+		{
+			flags = 3
+			steamid = 76561199394850438
+		},
+		{
+			flags = 3
+			steamid = 76561199058352228
+		},
+		{
+			flags = 3
+			steamid = 76561199549102226
+		},
+		{
+			flags = 3
+			steamid = 76561199555462883
+		},
+		{
+			flags = 3
+			steamid = 76561199611108013
+		},
+		{
+			flags = 3
+			steamid = 76561199850601648
+		},
+		{
+			flags = 3
+			steamid = 76561199183916290
+		},
+		{
+			flags = 3
+			steamid = 76561199564676689
+		},
+		{
+			flags = 3
+			steamid = 76561199163623793
+		},
+		{
+			flags = 3
+			steamid = 76561199303797916
+		},
+		{
+			flags = 3
+			steamid = 76561199550742344
+		},
+		{
+			flags = 3
+			steamid = 76561199866076144
+		},
+		{
+			flags = 3
+			steamid = 76561199762184078
+		},
+		{
+			flags = 3
+			steamid = 76561199226412509
+		},
+		{
+			flags = 3
+			steamid = 76561199467259226
+		},
+		{
+			flags = 3
+			steamid = 76561199733592110
+		},
+		{
+			flags = 3
+			steamid = 76561199193792820
+		},
+		{
+			flags = 3
+			steamid = 76561199138277989
+		},
+		{
+			flags = 3
+			steamid = 76561198320275083
+		},
+		{
+			flags = 3
+			steamid = 76561199754572769
+		},
+		{
+			flags = 3
+			steamid = 76561199879590587
+		},
+		{
+			flags = 3
+			steamid = 76561199606873431
+		},
+		{
+			flags = 3
+			steamid = 76561199619934502
+		},
+		{
+			flags = 3
+			steamid = 76561199579721071
+		},
+		{
+			flags = 3
+			steamid = 76561199843271115
+		},
+		{
+			flags = 3
+			steamid = 76561199754239604
+		},
+		{
+			flags = 3
+			steamid = 76561199637584169
+		},
+		{
+			flags = 3
+			steamid = 76561199678574240
+		},
+		{
+			flags = 3
+			steamid = 76561199216282975
+		},
+		{
+			flags = 3
+			steamid = 76561199524019168
+		},
+		{
+			flags = 3
+			steamid = 76561199156556622
+		},
+		{
+			flags = 3
+			steamid = 76561199597925461
+		},
+		{
+			flags = 3
+			steamid = 76561199814415055
+		},
+		{
+			flags = 3
+			steamid = 76561199197451741
+		},
+		{
+			flags = 3
+			steamid = 76561199435748692
+		},
+		{
+			flags = 3
+			steamid = 76561199298192900
+		},
+		{
+			flags = 3
+			steamid = 76561199884733684
+		},
+		{
+			flags = 3
+			steamid = 76561199601195714
+		},
+		{
+			flags = 3
+			steamid = 76561199781943233
+		},
+		{
+			flags = 3
+			steamid = 76561199054488680
+		},
+		{
+			flags = 3
+			steamid = 76561199867060441
+		},
+		{
+			flags = 3
+			steamid = 76561199259457097
+		},
+		{
+			flags = 3
+			steamid = 76561199218474055
+		},
+		{
+			flags = 3
+			steamid = 76561199547065490
+		},
+		{
+			flags = 3
+			steamid = 76561199665473033
+		},
+		{
+			flags = 3
+			steamid = 76561199043016126
+		},
+		{
+			flags = 3
+			steamid = 76561199162239713
+		},
+		{
+			flags = 3
+			steamid = 76561199387148645
+		},
+		{
+			flags = 3
+			steamid = 76561199817977817
+		},
+		{
+			flags = 3
+			steamid = 76561199782243853
+		},
+		{
+			flags = 3
+			steamid = 76561199867565703
+		},
+		{
+			flags = 3
+			steamid = 76561199806194945
+		},
+		{
+			flags = 3
+			steamid = 76561199818738203
+		},
+		{
+			flags = 3
+			steamid = 76561199391103965
+		},
+		{
+			flags = 3
+			steamid = 76561199171493419
+		},
+		{
+			flags = 3
+			steamid = 76561199163384447
+		},
+		{
+			flags = 3
+			steamid = 76561199593400239
+		},
+		{
+			flags = 3
+			steamid = 76561199507332046
+		},
+		{
+			flags = 3
+			steamid = 76561199521644392
+		},
+		{
+			flags = 3
+			steamid = 76561199123779785
+		},
+		{
+			flags = 3
+			steamid = 76561199834242658
+		},
+		{
+			flags = 3
+			steamid = 76561199578451554
+		},
+		{
+			flags = 3
+			steamid = 76561199077411720
+		},
+		{
+			flags = 3
+			steamid = 76561199883811759
+		},
+		{
+			flags = 3
+			steamid = 76561199833871994
+		},
+		{
+			flags = 3
+			steamid = 76561199645531549
+		},
+		{
+			flags = 3
+			steamid = 76561199566604215
+		},
+		{
+			flags = 3
+			steamid = 76561199438621021
+		},
+		{
+			flags = 3
+			steamid = 76561199728918924
+		},
+		{
+			flags = 3
+			steamid = 76561199789444237
+		},
+		{
+			flags = 3
+			steamid = 76561198428008938
+		},
+		{
+			flags = 3
+			steamid = 76561199519321292
+		},
+		{
+			flags = 3
+			steamid = 76561199211712190
+		},
+		{
+			flags = 3
+			steamid = 76561199488030651
+		},
+		{
+			flags = 3
+			steamid = 76561199558374025
+		},
+		{
+			flags = 3
+			steamid = 76561199128652075
+		},
+		{
+			flags = 3
+			steamid = 76561199178316700
+		},
+		{
+			flags = 3
+			steamid = 76561199886741669
+		},
+		{
+			flags = 3
+			steamid = 76561199694191146
+		},
+		{
+			flags = 3
+			steamid = 76561199635160221
+		},
+		{
+			flags = 3
+			steamid = 76561199387033284
+		},
+		{
+			flags = 3
+			steamid = 76561199660206815
+		},
+		{
+			flags = 3
+			steamid = 76561199234151015
+		},
+		{
+			flags = 3
+			steamid = 76561199663233634
+		},
+		{
+			flags = 3
+			steamid = 76561199808240667
+		},
+	]
+	player_volume_map = null
+}
